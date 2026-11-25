@@ -91,9 +91,6 @@ alias pdr="podman run"
 alias pdri="podman run -it"
 alias pde="podman exec -it"
 alias pdc="podman system prune"
-#-- llm
-alias agys="agy-auth switch"
-alias agyl="agy-auth list --all"
 
 #-- quick config & reload
 alias mz="nvim ~/alexmak/dotfiles/zsh/zshrc"

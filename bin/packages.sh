@@ -19,7 +19,6 @@ if [ "$(uname -s)" = "Darwin" ]; then
   brew install rust && rustup-init
   brew install --cask clash-verge-rev
   brew install --cask kitty orbstack dbeaver-community antigravity-cli
-  npm install -g @fikrilal/agy-auth
   brew install --cask freefilesync google-drive cryptomator helium-browser
   brew install --cask anki calibre
 
@@ -58,7 +57,6 @@ else
       rm -rf "${HOME}/tmp/paru-bin"
   )
   paru -S --needed antigravity-cli clash-verge-rev-bin
-  npm install -g @fikrilal/agy-auth
 fi
 
 echo "[packages.sh] Finished."
