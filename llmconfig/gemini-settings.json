@@ -42,7 +42,7 @@
       "command(mkfs)"
     ]
   },
-  "model": "Gemini 4 Argon (Medium)",
+  "model": "Gemini 4 Neon (Medium)",
   "verbosity": "high",
   "editor": "auto",
   "colorScheme": "dark",
