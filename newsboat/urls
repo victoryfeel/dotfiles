@@ -1,13 +1,13 @@
 # -------------------------
 # ------A1_TECH_NEWS-------
 # -------------------------
-https://hnrss.org/best "~A1_NEWS:HN-Best"
-https://hnrss.org/active "~A1_NEWS:HN-Active"
-https://hnrss.org/classic "~A1_NEWS:HN-Classic"
-https://hnrss.org/jobs "~A1_NEWS:HN-Jobs"
-https://hnrss.org/whoishiring/jobs "~A1_NEWS:HN-Who is hiring"
+#https://hnrss.org/best "~A1_NEWS:HN-Best"
+#https://hnrss.org/active "~A1_NEWS:HN-Active"
+#https://hnrss.org/classic "~A1_NEWS:HN-Classic"
+#https://hnrss.org/jobs "~A1_NEWS:HN-Jobs"
+#https://hnrss.org/whoishiring/jobs "~A1_NEWS:HN-Who is hiring"
 https://www.lesswrong.com/feed.xml?view=curated "~A1_NEWS:Less Wrong"
-https://www.lesswrong.com/feed.xml?karmaThreshold=95 "~A1_NEWS:Less Wrong Karma95"
+#https://www.lesswrong.com/feed.xml?karmaThreshold=95 "~A1_NEWS:Less Wrong Karma95"
 https://archlinux.org/feeds/news/ "~A1_NEWS:Arch Linux news"
 https://daily.juya.uk/rss.xml "~A1_NEWS:AI Daily News"
 https://www.youtube.com/feeds/videos.xml?channel_id=UCKARTq-t5SPMzwtft8FWwnA "~A1_NEWS:Last Week in AI"
@@ -85,16 +85,16 @@ https://herman.bearblog.dev/feed/ "~B4_WEB:Herman Martinus"
 # -------------------------
 # ------C1_HARDWARE_CHIP---
 # -------------------------
-https://www.abortretry.fail/feed "~C1_HARDWARE:Bradford Morgan White"
-https://computer.rip/rss.xml "~C1_HARDWARE:Crawford"
+#https://www.abortretry.fail/feed "~C1_HARDWARE:Bradford Morgan White"
+#https://computer.rip/rss.xml "~C1_HARDWARE:Crawford"
 #https://dfarq.homeip.net/feed/ "~C1_HARDWARE:Dave Farquhar"
 https://www.downtowndougbrown.com/feed/ "~C1_HARDWARE:Doug Brown"
 https://fabiensanglard.net/rss.xml "~C1_HARDWARE:Fabien Sanglard"
 #https://www.filfre.net/feed/ "~C1_HARDWARE:Jimmy Maher"
 #https://www.jeffgeerling.com/blog.xml "~C1_HARDWARE:Jeff Geerling"
-https://oldvcr.blogspot.com/feeds/posts/default "~C1_HARDWARE:Cameron Kaiser"
+#https://oldvcr.blogspot.com/feeds/posts/default "~C1_HARDWARE:Cameron Kaiser"
 https://www.righto.com/feeds/posts/default "~C1_HARDWARE:Ken Shirriff"
-https://feed.tedium.co/ "~C1_HARDWARE:Ernie Smith"
+#https://feed.tedium.co/ "~C1_HARDWARE:Ernie Smith"
 # -------------------------
 # ------C2_ENGINEERING_ARCHITECTURE
 # -------------------------
@@ -157,6 +157,7 @@ https://philiplaine.com/index.xml "~D_GEEKER:Philip Laine"
 https://refactoringenglish.com/index.xml "~D_GEEKER:Michael Lynch"
 https://skyfall.dev/rss.xml "~D_GEEKER:Mahad Kalam"
 https://timsh.org/rss/ "~D_GEEKER:Tim Sh"
+https://blog.baldassari.me/atom.xml "~D_GEEKER:François Baldassari"
 # -------------------------
 # ------E_TOOLCHAIN--------
 # -------------------------
@@ -175,7 +176,7 @@ https://decoded.legal/blog/index.xml "~E_TOOLCHAIN:law-firm"
 # -------------------------
 # ------X_SILICON_VALLEY---
 # -------------------------
-https://anildash.com/feed.xml "~X_VALLEY:Anil Dash"
+https://anildash.com/feed.xml "~X_VALLEY:Anil Dash(startup)"
 https://www.construction-physics.com/feed "~X_VALLEY:Brian Potter"
 https://www.theatlantic.com/feed/author/derek-thompson/ "~X_VALLEY:Derek Thompson"
 https://dynomight.net/feed.xml "~X_VALLEY:Dynomight"
@@ -184,11 +185,12 @@ https://www.experimental-history.com/feed "~X_VALLEY:Adam Mastroianni"
 https://gwern.substack.com/feed "~X_VALLEY:Gwern Branwen"
 https://raw.githubusercontent.com/Olshansk/rss-feeds/refs/heads/main/feeds/feed_paulgraham.xml "~X_VALLEY:Paul Graham Essays"
 http://www.aaronsw.com/2002/feeds/pgessays.rss "~X_VALLEY:Paul Graham Blog"
-https://pluralistic.net/feed/ "~X_VALLEY:Cory Doctorow"
+https://pluralistic.net/feed/ "~X_VALLEY:Cory Doctorow(news-comment)"
 #https://shkspr.mobi/blog/feed/ "~X_VALLEY:Terence Eden"
 https://simone.org/feed/ "~X_VALLEY:Simone Salis"
 https://steveblank.com/feed/ "~X_VALLEY:Steve Blank"
 https://www.wheresyoured.at/rss/ "~X_VALLEY:Ed Zitron"
+https://waitbutwhy.com/feed "~X_VALLEY:Wait But Why"
 # -------------------------
 # ------Z_XYT--------------
 # -------------------------
