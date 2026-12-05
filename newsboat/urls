@@ -9,12 +9,9 @@
 https://www.lesswrong.com/feed.xml?view=curated "~A1_NEWS:Less Wrong"
 #https://www.lesswrong.com/feed.xml?karmaThreshold=95 "~A1_NEWS:Less Wrong Karma95"
 https://archlinux.org/feeds/news/ "~A1_NEWS:Arch Linux news"
-https://daily.juya.uk/rss.xml "~A1_NEWS:AI Daily News"
-https://www.youtube.com/feeds/videos.xml?channel_id=UCKARTq-t5SPMzwtft8FWwnA "~A1_NEWS:Last Week in AI"
 http://www.ruanyifeng.com/blog/atom.xml "~A1_NEWS:阮一峰周刊"
 https://daringfireball.net/feeds/main "~A1_NEWS:John Gruber Apple News"
-https://www.bandwagonhost.net/tag/%e6%90%ac%e7%93%a6%e5%b7%a5-cn2-gia-e-%e9%99%90%e9%87%8f%e7%89%88/feed "~A1_NEWS:搬瓦工CN2限量"
-https://www.bandwagonhost.net/promotion/all-plans/feed "~A1_NEWS:搬瓦工优惠"
+https://lastweekin.ai/feed "~A1_NEWS:Last Week in AI"
 # -------------------------
 # ------A2_AI_KOL----------
 # -------------------------
@@ -32,8 +29,8 @@ https://martinalderson.com/feed.xml "~A2_AI_KOL:Martin Alderson"
 # -------------------------
 # ------A3_REPO_UTILITY----
 # -------------------------
-https://mshibanami.github.io/GitHubTrendingRSS/weekly/all.xml "~A3_REPO:repo_GitHub All Languages Weekly Trending"
-https://rssh-ub-opal-eight.vercel.app/hellogithub/home "~A3_REPO:repo_HelloGitHub Featured"
+#https://mshibanami.github.io/GitHubTrendingRSS/weekly/all.xml "~A3_REPO:repo_GitHub All Languages Weekly Trending"
+#https://rssh-ub-opal-eight.vercel.app/hellogithub/home "~A3_REPO:repo_HelloGitHub Featured"
 https://hellogithub.com/rss "~A3_REPO:repo_HelloGitHub Monthly"
 #https://www.johndcook.com/blog/feed/ "~A3_REPO_UTILITY:math-John Cook"
 #https://susam.net/feed.xml "~A3_UTILITY:math_Susam Pal"
@@ -59,7 +56,7 @@ https://herbsutter.com/feed/ "~B1_CPP:Sutter’s Mill"
 https://rss.diffbot.com/atom?url=https://www.blogger.com/profile/05280964633768289328 "~B1_CPP:Scott Meyers"
 https://www.fluentcpp.com/feed/ "~B1_CPP:Fluent C++"
 https://beej.us/blog/rss.xml "~B1_CPP:beej-network"
-https://www.modernescpp.com/index.php/feed/ "~B1_CPP:Rainer Grimm"
+https://www.modernescpp.com/index.php/feed/ "~B1_CPP:Modernes CPP"
 https://xania.org/feed "~B1_CPP:Matt Godbolt"
 # -------------------------
 # ------B2_LANG_RUST-------
@@ -70,18 +67,17 @@ https://blog.rust-lang.org/feed.xml "~B2_RUST:Rust Official"
 # -------------------------
 # ------B3_LANG_PYTHON-----
 # -------------------------
-https://gilesthomas.com/feed/rss.xml "~B3_PYTHON:Giles Thomas"
-https://iscinumpy.dev/index.xml "~B3_PYTHON:Henry Schreiner"
-https://pycon.blogspot.com/feeds/posts/default?alt=rss "~B3_PYTHON:PyCon US Committee"
-https://blog.miguelgrinberg.com/feed "~B3_PYTHON:Miguel Grinberg"
+#https://gilesthomas.com/feed/rss.xml "~B3_PYTHON:Giles Thomas"
+#https://iscinumpy.dev/index.xml "~B3_PYTHON:Henry Schreiner"
+#https://blog.miguelgrinberg.com/feed "~B3_PYTHON:Miguel Grinberg"
 # -------------------------
 # ------B4_LANG_WEB--------
 # -------------------------
-https://blog.jim-nielsen.com/feed.xml "~B4_WEB:Jim Nielsen"
-https://rss.diffbot.com/atom?url=https://evanhahn.com/blog/ "~B4_WEB:nodejs-Evan Hahn"
-https://overreacted.io/rss.xml "~B4_WEB:Dan Abramov"
-https://danieldelaney.net/feed "~B4_WEB:Daniel Delaney"
-https://herman.bearblog.dev/feed/ "~B4_WEB:Herman Martinus"
+#https://blog.jim-nielsen.com/feed.xml "~B4_WEB:Jim Nielsen"
+#https://rss.diffbot.com/atom?url=https://evanhahn.com/blog/ "~B4_WEB:nodejs-Evan Hahn"
+#https://overreacted.io/rss.xml "~B4_WEB:Dan Abramov"
+#https://danieldelaney.net/feed "~B4_WEB:Daniel Delaney"
+#https://herman.bearblog.dev/feed/ "~B4_WEB:Herman Martinus"
 # -------------------------
 # ------C1_HARDWARE_CHIP---
 # -------------------------
@@ -113,7 +109,7 @@ https://lucumr.pocoo.org/feed.atom "~C2_ARCH:Armin Ronacher"
 https://matduggan.com/rss/ "~C2_ARCH:Mat Duggan"
 https://seangoedecke.com/rss.xml "~C2_ARCH:Sean Goedecke"
 https://terriblesoftware.org/feed/ "~C2_ARCH:Matheus Lima"
-https://rss.diffbot.com/rss?url=https://mitchellh.com/writing "~C2_ARCH:Mitchell Hashimoto"
+#https://rss.diffbot.com/rss?url=https://mitchellh.com/writing "~C2_ARCH:Mitchell Hashimoto"
 https://xeiaso.net/blog.rss "~C2_ARCH:Xe Iaso"
 https://tomrenner.com/index.xml "~C2_ARCH:Tom Renner"
 # -------------------------
@@ -141,10 +137,10 @@ https://www.chiark.greenend.org.uk/~sgtatham/quasiblog/feed.xml "~C3_PERFORMANCE
 # -------------------------
 https://mjg59.dreamwidth.org/data/rss "~C4_SECURITY:Matthew Garrett"
 https://brutecat.com/rss.xml "~C4_SECURITY:Arvin Shivram"
-https://krebsonsecurity.com/feed/ "~C4_SECURITY:Brian Krebs"
+#https://krebsonsecurity.com/feed/ "~C4_SECURITY:Brian Krebs"
 https://lcamtuf.substack.com/feed "~C4_SECURITY:Michal Zalewski"
 https://micahflee.com/feed/ "~C4_SECURITY:Micah Lee"
-https://www.troyhunt.com/rss/ "~C4_SECURITY:Troy Hunt"
+#https://www.troyhunt.com/rss/ "~C4_SECURITY:Troy Hunt"
 # -------------------------
 # ------D_GEEKER_BLOG------
 # -------------------------
@@ -177,7 +173,7 @@ https://decoded.legal/blog/index.xml "~E_TOOLCHAIN:law-firm"
 # ------X_SILICON_VALLEY---
 # -------------------------
 https://anildash.com/feed.xml "~X_VALLEY:Anil Dash(startup)"
-https://www.construction-physics.com/feed "~X_VALLEY:Brian Potter"
+#https://www.construction-physics.com/feed "~X_VALLEY:Brian Potter"
 https://www.theatlantic.com/feed/author/derek-thompson/ "~X_VALLEY:Derek Thompson"
 https://dynomight.net/feed.xml "~X_VALLEY:Dynomight"
 https://ericmigi.com/rss.xml "~X_VALLEY:Eric Migicovsky"
@@ -189,15 +185,13 @@ https://pluralistic.net/feed/ "~X_VALLEY:Cory Doctorow(news-comment)"
 #https://shkspr.mobi/blog/feed/ "~X_VALLEY:Terence Eden"
 https://simone.org/feed/ "~X_VALLEY:Simone Salis"
 https://steveblank.com/feed/ "~X_VALLEY:Steve Blank"
-https://www.wheresyoured.at/rss/ "~X_VALLEY:Ed Zitron"
+https://www.wheresyoured.at/author/ed-zitron/rss/ "~X_VALLEY:Ed Zitron"
 https://waitbutwhy.com/feed "~X_VALLEY:Wait But Why"
 # -------------------------
 # ------Z_XYT--------------
 # -------------------------
-https://blog.luojie.net/index.xml "~Z:b_Roger"
 https://geekplux.com/feed.xml "~Z:b_geekplux"
 https://lexfridman.com/feed/podcast/ "~Z:yt_Lex Fridman"
-https://lmuo.blogspot.com/feeds/posts/default "~Z:b_山人樵話"
 https://www.youtube.com/feeds/videos.xml?channel_id=UCZGVB6g74LXWtkR3fX50ykg "~Z:yt_Edwin H."
 https://www.youtube.com/feeds/videos.xml?channel_id=UCD_cg9Tak9SvlPHRsWxUIpA "~Z:yt_BigEar TV"
 https://www.youtube.com/feeds/videos.xml?channel_id=UCXUPKJO5MZQN11PqgIvyuvQ "~Z:yt_Andrej Karpathy"
@@ -212,8 +206,5 @@ https://www.youtube.com/feeds/videos.xml?channel_id=UC0jzvznwtnsdXYIp415oC9g "~Z
 https://www.youtube.com/feeds/videos.xml?channel_id=UCLksRXfBiEITZMUo2ssjSdA "~Z:yt_Rust Nation UK"
 https://www.youtube.com/feeds/videos.xml?channel_id=UCBdn2g49kLEyjlssavwbxdQ "~Z:yt_RustLab Conference"
 https://www.youtube.com/feeds/videos.xml?channel_id=UC9sLTozvg2SJme_W1in5s9Q "~Z:yt_RustNL"
-https://rss.diffbot.com/atom?url=https://space.bilibili.com/13081489/dynamic "~Z:yt_thecw"
 https://rss.diffbot.com/atom?url=https://www.youtube.com/@TheBuilders_Kscope/videos "~Z:yt_The Builders with Walter Isaacson"
-https://xcancel.com/theapplehub/rss "~Z:x_Apple Hub"
-https://xcancel.com/geekplux/rss "~Z:x_geekplux"
 https://xcancel.com/karpathy/rss "~Z:x_karpathy"
