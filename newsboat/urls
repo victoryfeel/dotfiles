@@ -2,7 +2,7 @@
 # ---------------------------------Silicon Valley---------------------------------
 # --------------------------------------------------------------------------------
 # ------1-valley-news
-https://hnrss.org/best "~valley_news:HN-Best"
+https://hnrss.org/best?link=comments "~valley_news:HN-Best"
 https://www.lesswrong.com/feed.xml?view=curated "~valley_news:Less Wrong"
 https://www.techmeme.com/feed.xml "~valley_news:Techmeme"
 https://lastweekin.ai/feed "~valley_news:Last Week in AI"
