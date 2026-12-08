@@ -47,16 +47,26 @@ mkdir -p "$HOME/.gemini/antigravity-cli/"
 ln -sf "$DOTFILES/llmconfig/gemini-settings.json" "$HOME/.gemini/antigravity-cli/settings.json"
 ln -sf "$DOTFILES/llmconfig/GEMINI.md" "$HOME/.gemini/GEMINI.md"
 
-## ============================================ ##
-## ========  gui tools config for mac  ======== ##
-## ============================================ ##
+## =============================== ##
+## =========  gui tools  ========= ##
+## =============================== ##
+# clash-verge
+mkdir -p "$HOME/.local/share/io.github.clash-verge-rev.clash-verge-rev"
+mkdir -p "$HOME/.local/share/io.github.clash-verge-rev.clash-verge-rev/profiles"
+ln -sf "$DOTFILES/clash-verge/dns_config.yaml" "$HOME/.local/share/io.github.clash-verge-rev.clash-verge-rev/dns_config.yaml"
+ln -sf "$DOTFILES/clash-verge/verge.yaml" "$HOME/.local/share/io.github.clash-verge-rev.clash-verge-rev/verge.yaml"
+ln -sf "$DOTFILES/clash-verge/profiles/Merge.yaml" "$HOME/.local/share/io.github.clash-verge-rev.clash-verge-rev/profiles/Merge.yaml"
+ln -sf "$DOTFILES/clash-verge/profiles/Script.js" "$HOME/.local/share/io.github.clash-verge-rev.clash-verge-rev/profiles/Script.js"
+# mpv
+ln -sfn "$DOTFILES/mpv/portable_config" "$HOME/.config/mpv"
+
+## =============================== ##
+## ==========  mac gui  ========== ##
+## =============================== ##
 if [ "$(uname -s)" = "Darwin" ]; then
   # alacritty
   # mkdir -p "$HOME/.config/alacritty"
   # ln -sf "$DOTFILES/alacritty/alacritty.toml" "$HOME/.config/alacritty/alacritty.toml"
-
-  # mpv
-  ln -sfn "$DOTFILES/mpv/portable_config" "$HOME/.config/mpv"
 fi
 
 echo "[link.sh] Finished."

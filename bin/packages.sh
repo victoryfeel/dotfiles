@@ -45,6 +45,8 @@ else
   sudo pacman -S --needed --noconfirm go gopls golangci-lint
   sudo pacman -S --needed --noconfirm rustup
   sudo pacman -S --needed --noconfirm keyd
+  # gui
+  sudo pacman -S --needed --noconfirm rclone kitty helium-browser-bin mpv dbeaver
 
   command -v paru >/dev/null || (
     mkdir -p "${HOME}/tmp" &&
