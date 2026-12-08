@@ -11,6 +11,9 @@ mkdir -p "$HOME/.local/share"
 ln -sfn "$DOTFILES/fonts" "$HOME/.local/share/fonts"
 ln -sfn "$DOTFILES/scripts" "$HOME/.config/scripts"
 ln -sfn "$DOTFILES/fastfetch" "$HOME/.config/fastfetch"
+# kitty
+mkdir -p "$HOME/.config/kitty"
+ln -sf "$DOTFILES/kitty/kitty.conf" "$HOME/.config/kitty/kitty.conf"
 # zsh
 mkdir -p "$HOME/.config/zsh"
 ln -sf "$DOTFILES/zsh/zshrc" "$HOME/.config/zsh/.zshrc"
@@ -51,8 +54,6 @@ if [ "$(uname -s)" = "Darwin" ]; then
   # alacritty
   # mkdir -p "$HOME/.config/alacritty"
   # ln -sf "$DOTFILES/alacritty/alacritty.toml" "$HOME/.config/alacritty/alacritty.toml"
-
-  # ghostty
 
   # mpv
   ln -sfn "$DOTFILES/mpv/portable_config" "$HOME/.config/mpv"
