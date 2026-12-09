@@ -41,11 +41,11 @@ mkdir -p "$HOME/.config/lazydocker"
 ln -sf "$DOTFILES/lazygit/config-lazydocker.yml" "$HOME/.config/lazydocker/config.yml"
 
 ## =============================== ##
-## ========  llm configs  ======== ##
+## ========  agent configs  ======== ##
 ## =============================== ##
 mkdir -p "$HOME/.gemini/antigravity-cli/"
-ln -sf "$DOTFILES/llmconfig/gemini-settings.json" "$HOME/.gemini/antigravity-cli/settings.json"
-ln -sf "$DOTFILES/llmconfig/GEMINI.md" "$HOME/.gemini/GEMINI.md"
+ln -sf "$DOTFILES/agent/gemini-settings.json" "$HOME/.gemini/antigravity-cli/settings.json"
+ln -sf "$DOTFILES/agent/GEMINI.md" "$HOME/.gemini/GEMINI.md"
 
 ## =============================== ##
 ## =========  gui tools  ========= ##
@@ -64,9 +64,8 @@ ln -sfn "$DOTFILES/mpv/portable_config" "$HOME/.config/mpv"
 ## ==========  mac gui  ========== ##
 ## =============================== ##
 if [ "$(uname -s)" = "Darwin" ]; then
-  # alacritty
-  # mkdir -p "$HOME/.config/alacritty"
-  # ln -sf "$DOTFILES/alacritty/alacritty.toml" "$HOME/.config/alacritty/alacritty.toml"
+  # mpv
+  ln -sfn "$DOTFILES/mpv/portable_config" "$HOME/.config/mpv"
 fi
 
 echo "[link.sh] Finished."
