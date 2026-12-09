@@ -19,7 +19,7 @@ function main(config) {
     proxies: nonHkProxies.length > 0 ? nonHkProxies : [mainGroup],
     url: "https://www.gstatic.com/generate_204",
     interval: 300,
-    tolerance: 100,
+    tolerance: 50,
   });
 
   // 3. AI 服务专属规则
