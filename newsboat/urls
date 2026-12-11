@@ -2,15 +2,13 @@
 # ---------------------------------Silicon Valley---------------------------------
 # --------------------------------------------------------------------------------
 # ------1-valley-news
-https://hnrss.org/best?link=comments "~valley_news:HN-Best"
+#https://hnrss.org/best?link=comments "~valley_news:HN-Best"
 https://www.lesswrong.com/feed.xml?view=curated "~valley_news:Less Wrong"
-https://www.techmeme.com/feed.xml "~valley_news:Techmeme"
 https://lastweekin.ai/feed "~valley_news:Last Week in AI"
 https://raw.githubusercontent.com/Olshansk/rss-feeds/refs/heads/main/feeds/feed_paulgraham.xml "~valley_news:Paul Graham Essays"
 https://steveblank.com/feed/ "~valley_news:Steve Blank"
 https://ericmigi.com/rss.xml "~valley_news:Eric Migicovsky"
 https://anildash.com/feed.xml "~valley_news:Anil Dash"
-https://stratechery.com/feed/ "~valley_news:Stratechery"
 https://www.construction-physics.com/feed "~valley_news:Brian Potter"
 #https://hnrss.org/jobs "~valley_news:HN-Jobs"
 #https://hnrss.org/whoishiring/jobs "~valley_news:HN-Who is hiring"
