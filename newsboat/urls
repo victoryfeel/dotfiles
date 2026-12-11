@@ -76,9 +76,9 @@ https://evanhahn.com/feed.xml "~hybride_lang:Evan Hahn"
 # https://gilesthomas.com/feed/rss.xml "~hybride_lang:Giles Thomas"
 # ------5-repo
 https://hellogithub.com/rss "~repo:HelloGitHub Monthly"
-https://mshibanami.github.io/GitHubTrendingRSS/weekly/c++.xml "~repo:GitHub Trending C++"
-https://mshibanami.github.io/GitHubTrendingRSS/weekly/rust.xml "~repo:GitHub Trending Rust"
-https://mshibanami.github.io/GitHubTrendingRSS/weekly/go.xml "~repo:GitHub Trending Go"
+# https://mshibanami.github.io/GitHubTrendingRSS/weekly/c++.xml "~repo:GitHub Trending C++"
+# https://mshibanami.github.io/GitHubTrendingRSS/weekly/rust.xml "~repo:GitHub Trending Rust"
+# https://mshibanami.github.io/GitHubTrendingRSS/weekly/go.xml "~repo:GitHub Trending Go"
 # --------------------------------------------------------------------------------
 # ---------------------------------Engineering------------------------------------
 # --------------------------------------------------------------------------------
