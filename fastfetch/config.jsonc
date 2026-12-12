@@ -38,12 +38,6 @@
       "keyColor": "cyan"
     },
     {
-      "type": "wm",
-      "key": "wm",
-      "keyColor": "cyan",
-      "format": "{pretty-name}"
-    },
-    {
       "type": "shell",
       "key": "sh",
       "keyColor": "cyan",
