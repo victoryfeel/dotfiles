@@ -83,5 +83,5 @@ highlight article ":.*\\(embedded flash\\)$" magenta default
 ##===========================##
 ##========  IGNORES  ========##
 ##===========================##
-ignore-article "https://daringfireball.net/feeds/main" "title =~ \"\\[Sponsor\\]\""
 ignore-article "https://jiteshcodes.com/index.xml" "title =~ \"Sponsor\""
+ignore-article "https://stratechery.com/feed/" "title !~ \"^[0-9]{4}\\.[0-9]+:\""
