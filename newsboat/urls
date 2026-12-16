@@ -90,11 +90,3 @@ https://lcamtuf.substack.com/feed "~security:Michal Zalewski"
 https://michael.stapelberg.ch/feed.xml "~toolchain:Michael Stapelberg (Go/Linux)"
 https://jesseduffield.com/feed.xml "~toolchain:Jesse Duffield(lazygit)"
 https://fredrikaverpil.github.io/blog/index.xml "~toolchain:Fredrik Averpil(nvim)"
-# --------------------------------------------------------------------------------
-# ---------------------------------Leisure Reading---------------------------------
-# --------------------------------------------------------------------------------
-https://www.experimental-history.com/feed "~leisure:Adam Mastroianni"
-https://dynomight.net/feed.xml "~leisure:Dynomight"
-https://waitbutwhy.com/feed "~leisure:Wait But Why"
-https://gwern.substack.com/feed "~leisure:Gwern Branwen"
-https://www.lesswrong.com/feed.xml?view=curated "~leisure:Less Wrong"
