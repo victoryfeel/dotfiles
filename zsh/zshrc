@@ -38,8 +38,7 @@ if [[ "$OSTYPE" == darwin* ]]; then
   alias xc='brew cleanup'
 else
   #-- pacman & paru
-  alias xu='sudo pacman -Syu'
-  alias yu='paru -Syu'
+  alias xu='paru -Syu'
   alias xs='pacman -Ss'
   alias ys='paru -Ss'
   alias xsi='pacman -Qi'
