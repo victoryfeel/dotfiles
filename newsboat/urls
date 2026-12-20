@@ -11,6 +11,7 @@ https://www.ben-evans.com/benedictevans?format=rss "~valley_news:What matters in
 #--
 https://www.construction-physics.com/feed "~valley_news:Brian Potter(Hard Tech)"
 http://www.ruanyifeng.com/blog/atom.xml "~valley_news:阮一峰周刊"
+https://www.supertechfans.com/cn/index.xml "~valley_news:HackerNews每日摘要"
 # ------2-valley-kol
 https://karpathy.bearblog.dev/feed/ "~valley_kol:Andrej Karpathy Blog"
 https://www.youtube.com/feeds/videos.xml?channel_id=UCXUPKJO5MZQN11PqgIvyuvQ "~valley_kol:Andrej Karpathy YouTube"
@@ -27,19 +28,17 @@ https://minimaxir.com/index.xml "~valley_kol:Max Woolf"
 # ---------------------------------Cpp_Rust_Go------------------------------------
 # --------------------------------------------------------------------------------
 # ------1-cpp
+https://meetingcpp.com/blogroll.xml "~cpp:CPP Weekly"
 https://xania.org/feed "~cpp:Matt Godbolt"
 https://herbsutter.com/feed/ "~cpp:Sutter's Mill"
 https://thecppway.com/index.xml "~cpp:The C++ way (Andrzej)"
 https://bannalia.blogspot.com/feeds/posts/default "~cpp:Bannalia note"
-https://meetingcpp.com/blogroll.xml "~cpp:CPP Weekly"
 # ------2-rust
-https://blog.rust-lang.org/feed.xml "~rust:Rust Official"
 https://this-week-in-rust.org/rss.xml "~rust:This Week in Rust"
 https://tokio.rs/blog/index.xml "~rust:Tokio"
 https://matklad.github.io/feed.xml "~rust:Aleksey Kladov"
 https://without.boats/index.xml "~rust:Without Boats"
 # ------3-go
-https://go.dev/blog/feed.atom "~go:Go Official"
 https://golangweekly.com/rss "~go: Golang Weekly"
 https://research.swtch.com/feed.atom "~go:Russ Cox"
 https://eli.thegreenplace.net/feeds/all.atom.xml "~go:Eli Bendersky"
