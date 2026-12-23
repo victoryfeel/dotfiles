@@ -1,0 +1,157 @@
+name: AlexMak
+desc: Loyalsoldier's whitelist and AI-NonHK
+
+# Out Stash only IPv4
+ipv6: false
+
+dns: #!replace
+  enable: true
+  enhanced-mode: fake-ip
+  use-hosts: true
+  nameserver:
+    - https://223.5.5.5/dns-query
+    - https://1.12.12.12/dns-query
+  fake-ip-filter:
+    - "*.lan"
+    - "*.local"
+    - "*.localhost"
+    - "*.test"
+    - "+.home.arpa"
+    - "+.apple.com"
+    - "+.icloud.com"
+    - "+.mzstatic.com"
+    - "+.cdn-apple.com"
+    - "+.stun.*.*"
+    - "+.stun.*.*.*"
+    - "+.stun.*.*.*.*"
+    - "time.*.com"
+    - "ntp.*.com"
+    - "+.pool.ntp.org"
+    - "geosite:cn"
+
+rule-providers: #!replace
+  reject:
+    type: http
+    behavior: domain
+    url: "https://cdn.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/reject.txt"
+    interval: 86400
+
+  icloud:
+    type: http
+    behavior: domain
+    url: "https://cdn.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/icloud.txt"
+    interval: 86400
+
+  apple:
+    type: http
+    behavior: domain
+    url: "https://cdn.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/apple.txt"
+    interval: 86400
+
+  proxy:
+    type: http
+    behavior: domain
+    url: "https://cdn.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/proxy.txt"
+    interval: 86400
+
+  direct:
+    type: http
+    behavior: domain
+    url: "https://cdn.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/direct.txt"
+    interval: 86400
+
+  private:
+    type: http
+    behavior: domain
+    url: "https://cdn.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/private.txt"
+    interval: 86400
+
+  telegramcidr:
+    type: http
+    behavior: ipcidr
+    url: "https://cdn.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/telegramcidr.txt"
+    interval: 86400
+
+  cncidr:
+    type: http
+    behavior: ipcidr
+    url: "https://cdn.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/cncidr.txt"
+    interval: 86400
+
+  lancidr:
+    type: http
+    behavior: ipcidr
+    url: "https://cdn.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/lancidr.txt"
+    interval: 86400
+
+proxy-groups: #!replace
+  - name: Default
+    type: smart
+    include-all: true
+    filter: "^(?i)(?!.*(剩余|重置|到期|官网|套餐|流量|超时)).*"
+
+  - name: AI-NonHK
+    type: url-test
+    include-all: true
+    filter: "^(?i)(?!.*(香港|hk|hong\\s?kong|剩余|重置|到期|官网|套餐|流量|超时)).*"
+    url: "https://www.gstatic.com/generate_204"
+    interval: 300
+    tolerance: 50
+    lazy: false
+
+script:
+  shortcuts:
+    quic: network == 'udp' and dst_port == 443
+
+rules: #!replace
+  # --------  1-Apple and Direct  --------
+  - RULE-SET,private,DIRECT
+  - RULE-SET,icloud,DIRECT
+  - RULE-SET,apple,DIRECT
+  - RULE-SET,lancidr,DIRECT,no-resolve
+
+  # --------  2-QUIC  --------
+  - SCRIPT,quic,REJECT
+
+  # --------  3-AI  --------
+  # OpenAI ChatGPT
+  - DOMAIN-SUFFIX,openai.com,AI-NonHK
+  - DOMAIN-SUFFIX,chatgpt.com,AI-NonHK
+  - DOMAIN-SUFFIX,oaistatic.com,AI-NonHK
+  - DOMAIN-SUFFIX,oaiusercontent.com,AI-NonHK
+  - DOMAIN-SUFFIX,sora.com,AI-NonHK
+  - DOMAIN-SUFFIX,statsig.com,AI-NonHK
+  - DOMAIN-SUFFIX,statsigapi.net,AI-NonHK
+  - DOMAIN-SUFFIX,featuregates.org,AI-NonHK
+  - DOMAIN-SUFFIX,livekit.cloud,AI-NonHK
+  - DOMAIN-SUFFIX,challenges.cloudflare.com,AI-NonHK
+  - DOMAIN-SUFFIX,arkoselabs.com,AI-NonHK
+  # Anthropic Claude
+  - DOMAIN-SUFFIX,anthropic.com,AI-NonHK
+  - DOMAIN-SUFFIX,claude.ai,AI-NonHK
+  - DOMAIN-SUFFIX,claude.com,AI-NonHK
+  - DOMAIN-SUFFIX,claudeusercontent.com,AI-NonHK
+  # Google Gemini
+  - DOMAIN-SUFFIX,gemini.google.com,AI-NonHK
+  - DOMAIN-SUFFIX,aistudio.google.com,AI-NonHK
+  - DOMAIN-SUFFIX,ai.google.dev,AI-NonHK
+  - DOMAIN-SUFFIX,notebooklm.google,AI-NonHK
+  - DOMAIN-SUFFIX,notebooklm.google.com,AI-NonHK
+  - DOMAIN-SUFFIX,antigravity.google,AI-NonHK
+  - DOMAIN-SUFFIX,antigravity.google.com,AI-NonHK
+  - DOMAIN-SUFFIX,generativelanguage.googleapis.com,AI-NonHK
+  - DOMAIN-SUFFIX,alkalimakersuite-pa.clients6.google.com,AI-NonHK
+  - DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com,AI-NonHK
+  - DOMAIN-SUFFIX,antigravity-pa.googleapis.com,AI-NonHK
+  # Meta Muse
+  - DOMAIN-SUFFIX,muse.ai,AI-NonHK
+  - DOMAIN-SUFFIX,meta.ai,AI-NonHK
+  - DOMAIN-SUFFIX,metaaiusercontent.com,AI-NonHK
+
+  # --------  4-Rest  --------
+  - RULE-SET,reject,REJECT
+  - RULE-SET,proxy,Default
+  - RULE-SET,direct,DIRECT
+  - RULE-SET,telegramcidr,Default,no-resolve
+  - RULE-SET,cncidr,DIRECT,no-resolve
+  - MATCH,Default
