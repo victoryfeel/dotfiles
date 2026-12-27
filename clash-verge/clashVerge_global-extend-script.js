@@ -93,14 +93,28 @@ function main(config, profileName) {
     "DOMAIN-SUFFIX,metaaiusercontent.com,AI-NonHK",
   ];
 
+  const dockerRules = [
+    "DOMAIN-SUFFIX,docker.io,Default",
+    "DOMAIN-SUFFIX,docker.com,Default",
+    "DOMAIN-SUFFIX,dockerhub.com,Default",
+    "DOMAIN-SUFFIX,dockerstatic.com,Default",
+    "DOMAIN-SUFFIX,dseasb33srnrn.cloudfront.net,Default",
+    "DOMAIN-KEYWORD,docker-images-prod,Default",
+    "DOMAIN-SUFFIX,ghcr.io,Default",
+    "DOMAIN-SUFFIX,gcr.io,Default",
+    "DOMAIN-SUFFIX,quay.io,Default",
+    "DOMAIN-SUFFIX,pkg.dev,Default",
+  ];
+
   config.rules = [
     // -------- 1-Apple and Direct --------
     "RULE-SET,private,DIRECT",
     "RULE-SET,icloud,DIRECT",
     "RULE-SET,apple,DIRECT",
     "RULE-SET,lancidr,DIRECT,no-resolve",
-    // -------- 2-AI --------
+    // -------- 2-AI and Docker --------
     ...aiRules,
+    ...dockerRules,
     // -------- 3-Rest --------
     "RULE-SET,reject,REJECT",
     "RULE-SET,proxy,Default",
