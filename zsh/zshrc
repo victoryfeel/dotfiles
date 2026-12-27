@@ -82,14 +82,9 @@ function psg {
   ps -fp $pids
 }
 
-#-- podman
+#-- docker & podman
 alias pd="podman"
-alias pds="podman search"
-alias pdp="podman pull"
-alias pdr="podman run"
-alias pdri="podman run -it"
-alias pde="podman exec -it"
-alias pdc="podman system prune"
+alias dk="dk"
 
 #-- quick config & reload
 alias mz="nvim ~/alexmak/dotfiles/zsh/zshrc"
@@ -133,7 +128,10 @@ function y() {
 ## ================= git =================
 #-- repo checker
 function gcheck {
-  git rev-parse --is-inside-work-tree &>/dev/null || { echo "Not a git repository"; return 1; }
+  git rev-parse --is-inside-work-tree &>/dev/null || {
+    echo "Not a git repository"
+    return 1
+  }
   ${EDITOR:-nvim} =(
     echo "========== !!Basic Info!! =========="
     echo "Created:     $(git log --reverse --format='%ad' --date=short | head -1)"
