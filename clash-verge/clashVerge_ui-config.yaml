@@ -1,13 +1,12 @@
 # Clash Verge Config
 
 app_log_level: null
-
 app_log_max_size: 128
 app_log_max_count: 8
 language: en
 theme_mode: system
 tray_event: null
-env_type: bash
+env_type: powershell
 start_page: /
 startup_script: null
 traffic_graph: true
@@ -21,14 +20,31 @@ collapse_navbar: false
 sysproxy_tray_icon: false
 tun_tray_icon: false
 enable_tun_mode: true
-enable_auto_launch: false
-enable_silent_start: false
+enable_auto_launch: true
+enable_silent_start: true
 enable_system_proxy: false
 enable_proxy_guard: false
 enable_bypass_check: true
-
 enable_dns_settings: false
-profile_dns_settings: {}
+profile_dns_settings:
+  L2CNxR3CB1Y4:
+    enabled: false
+  LXOC7H0KJsrs:
+    enabled: false
+  LdOBgXHzA8KS:
+    enabled: false
+  RBscHBcR1G4x:
+    enabled: false
+  RD6oStIC89Yn:
+    enabled: false
+  RJj7j4E1jsKe:
+    enabled: false
+  RRhkVr2soJkP:
+    enabled: false
+  Rglz3uL9LkTP:
+    enabled: false
+  Rhw3l4c4JFS7:
+    enabled: false
 use_default_bypass: true
 system_proxy_bypass: null
 proxy_guard_duration: 30
@@ -56,7 +72,8 @@ home_cards:
   test: false
   traffic: true
 auto_close_connection: true
-auto_check_update: false
+auto_switch_selector_group: null
+auto_check_update: true
 default_latency_test: null
 default_latency_timeout: null
 enable_auto_delay_detection: null
@@ -84,7 +101,7 @@ auto_log_clean: 2
 enable_auto_backup_schedule: true
 auto_backup_interval_hours: 24
 auto_backup_on_change: true
-verge_mixed_port: 7897
+verge_mixed_port: 5102
 verge_socks_port: 7898
 verge_socks_enabled: false
 verge_port: 7899

@@ -106,9 +106,9 @@ vim.keymap.set("n", "<leader>pi", function()
 				dir_path = function()
 					local git_root = vim.fn.system("git rev-parse --show-toplevel"):gsub("\n", "")
 					if vim.v.shell_error == 0 then
-						return git_root .. "/assets/image"
+						return git_root .. "/assets"
 					end
-					return "/assets/image"
+					return "/assets"
 				end,
 				use_absolute_path = false,
 				copy_images = true,
@@ -169,7 +169,7 @@ vim.api.nvim_buf_create_user_command(0, "NoteClean", function()
 		"-e",
 		"\\]\\(",
 		root .. "/core",
-		root .. "/assets/subpage",
+		root .. "/assets",
 	}
 
 	-- Execute system command and return output as Lua array
@@ -217,9 +217,7 @@ vim.api.nvim_buf_create_user_command(0, "NoteClean", function()
 	-- =========================================================
 	-- Collect physical asset files and compute difference set
 	-- =========================================================
-	local all_assets = {}
-	vim.list_extend(all_assets, vim.fn.globpath(root .. "/assets/image", "**/*", false, true))
-	vim.list_extend(all_assets, vim.fn.globpath(root .. "/assets/subpage", "**/*.md", false, true))
+	local all_assets = vim.fn.globpath(root .. "/assets", "**/*", false, true)
 
 	local unused_items = {}
 	for _, file in ipairs(all_assets) do

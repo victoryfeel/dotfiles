@@ -41,7 +41,9 @@ ln -sf "$DOTFILES/lazygit/config-lazydocker.yml" "$HOME/.config/lazydocker/confi
 ## ========  agent configs  ======== ##
 ## =============================== ##
 mkdir -p "$HOME/.gemini/antigravity-cli/"
-ln -sf "$DOTFILES/agent/gemini-settings.json" "$HOME/.gemini/antigravity-cli/settings.json"
+if [ ! -e "$HOME/.gemini/antigravity-cli/settings.json" ] && [ ! -L "$HOME/.gemini/antigravity-cli/settings.json" ]; then
+  cp "$DOTFILES/agent/gemini-settings.json" "$HOME/.gemini/antigravity-cli/settings.json"
+fi
 ln -sf "$DOTFILES/agent/GEMINI.md" "$HOME/.gemini/GEMINI.md"
 
 ## =============================== ##

@@ -2,7 +2,6 @@
 # quitOnTopLevelReturn: true
 os:
   openLink: '"${HOME}/.config/scripts/browser-in-host.sh" {{link}}'
-
 ##== gui
 gui:
   nerdFontsVersion: "3"
@@ -24,7 +23,7 @@ git:
 ##== keymap
 keybinding:
   universal:
-    quit: "q"
+    quit: ["q", <ctrl+c>]
     nextTab: "]"
     prevTab: "["
   files:
