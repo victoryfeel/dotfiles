@@ -85,6 +85,7 @@ function psg {
 #-- docker & podman
 alias pd="podman"
 alias dk="docker"
+alias dkc="docker compose"
 
 #-- quick config & reload
 alias mz="nvim ~/alexmak/dotfiles/zsh/zshrc"
